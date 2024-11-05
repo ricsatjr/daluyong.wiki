@@ -17,7 +17,7 @@ Ito ring #2 ang ginamit kong batayan para ipakita na halos tumutugma naman ang f
 
 Sa ngayon, ok pa ako sa Pagasa website bilang pangunahing pinagkukunan ng impormasyon. Tempting tumingin sa iba-ibang sources, at mayroon ka rin namang makukuhang dagdag na info sa mga yun. Pero kadalasan nagiging info overload rin para sa akin. 
 
-Kaya ako, dito muna sa [Dost_pagasa](https://www.facebook.com/PAGASA.DOST.GOV.PH) info. Yes, marami pang pwedeng iimprove rito. Kaya pagtulung-tulungan natin. 
+Kaya ako, dito muna sa DOST-PAGASA (https://bagong.pagasa.dost.gov.ph/) info. Yes, marami pang pwedeng iimprove rito. Kaya pagtulung-tulungan natin. 
 
 Kayo, ano ang weather info hack niyo kapag may bagyo?
 
