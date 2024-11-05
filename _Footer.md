@@ -2,3 +2,5 @@
 
 All articles here are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/CC_BY_icon.svg/88px-CC_BY_icon.svg.png)
+
