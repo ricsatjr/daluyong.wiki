@@ -30,4 +30,4 @@ The author provided the key ideas and the initial text. The text was improved wi
 
 **To cite this work**:
 
-Saturay, Ricarido Jr. (2024). _Use lead time in PAGASA’s TCWS to reduce class suspensions and learning loss_. Daluyong. Retrieved <date of access> from [https://github.com/ricsatjr/daluyong/wiki/warning-lead-time-and-class-suspensions](https://github.com/ricsatjr/daluyong/wiki/warning-lead-time-and-class-suspensions)
+Saturay, Ricarido Jr. (2024). _Use lead time in PAGASA’s TCWS to reduce class suspensions and learning loss_. Daluyong. Retrieved \<date of access\> from [https://github.com/ricsatjr/daluyong/wiki/warning-lead-time-and-class-suspensions](https://github.com/ricsatjr/daluyong/wiki/warning-lead-time-and-class-suspensions)
