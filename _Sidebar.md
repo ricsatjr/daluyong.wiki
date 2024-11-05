@@ -1,0 +1,1 @@
+Do you have comments or questions for this article? Or do you have any topic suggestions? Please send them to me by creating an [issue ticket](https://github.com/ricsatjr/daluyong/issues/new/choose)
