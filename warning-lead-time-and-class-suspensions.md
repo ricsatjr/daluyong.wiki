@@ -25,3 +25,9 @@ DOST-PAGASA modifies tropical cyclone wind signal (TCWS) system (23 March 2022) 
 
 **Note:** 
 The author provided the key ideas and the initial text. The text was improved with the help of some colleagues and generative AI. The author has reviewed the final version, and takes full responsibility for it.
+
+------------------------
+
+**To cite this work**:
+
+Saturay, Ricarido Jr. (2024). _Use lead time in PAGASA’s TCWS to reduce class suspensions and learning loss_. Daluyong. Retrieved <date of access> from [https://github.com/ricsatjr/daluyong/wiki/warning-lead-time-and-class-suspensions](https://github.com/ricsatjr/daluyong/wiki/warning-lead-time-and-class-suspensions)
