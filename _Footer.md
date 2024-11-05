@@ -1,4 +1,4 @@
-**Mr. Saturay** is a Special Science Teacher at the Philippine Science High School (PSHS) CAR Campus, a geoscientist, and a PhD Data Science candidate at the University of the Philippines Diliman (UP Diliman). The views expressed herein are his own, and do not necessarily reflect the views and positions of  PSHS and UP Diliman.
+**Ricarido Saturay, Jr.** is a Special Science Teacher at the Philippine Science High School (PSHS) CAR Campus, a geoscientist, and a PhD Data Science candidate at the University of the Philippines Diliman (UP Diliman). The views expressed herein are his own, and do not necessarily reflect the views and positions of  PSHS and UP Diliman.
 
 All articles here are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
