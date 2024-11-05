@@ -1,5 +1,6 @@
 # Use lead time in PAGASA’s TCWS to reduce class suspensions and learning loss
 **Ricarido M. Saturay, Jr.**
+updated: November 4, 2024
 
 The [Department of Education's Order No. 37, series of 2022](https://www.deped.gov.ph/wp-content/uploads/2022/09/DO_s2022_037.pdf), needs urgent review, specifically its provision on automatic class suspensions due to [Tropical Cyclone Wind Signals (TCWS)](https://bagong.pagasa.dost.gov.ph/press-release/108). This order automatically suspends classes up to the Grade 12 level in areas placed under any TCWS, even Signal #1. While intended to ensure student safety during weather disturbances, its implementation may be causing unnecessary disruptions to our children's education.
 
@@ -21,10 +22,5 @@ I welcome further discussion on this proposal.
 DepEd DO 37 s 2022 (https://www.deped.gov.ph/wp-content/uploads/2022/09/DO_s2022_037.pdf)
 DOST-PAGASA modifies tropical cyclone wind signal (TCWS) system (23 March 2022) (https://bagong.pagasa.dost.gov.ph/press-release/108)
 
-------------------------------------------------------------------------------------------------------------------------
-
-**Mr. Saturay** is a teacher at the Philippine Science High School (PSHS) CAR Campus, a geoscientist, and a PhD Data Science candidate. The above views are his own, and do not necessarily reflect the views and position of the PSHS System.
-
-This work is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-
-**Note:** The author provided the key ideas and the initial text. The text was improved with the help of some colleagues and generative AI. The author has reviewed the final version, and takes full responsibility for it.
+**Note:** 
+The author provided the key ideas and the initial text. The text was improved with the help of some colleagues and generative AI. The author has reviewed the final version, and takes full responsibility for it.
