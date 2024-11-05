@@ -1,7 +1,7 @@
 # (in progress) Navigating the PAGASA weather information system 
 **Ricarido M. Saturay, Jr.**
 
-updated: November 4, 2024
+updated: November 5, 2024
 
 ## Weather info hacks
 _(This is from my [Facebook post, as of November 5, 1500H PST](https://www.facebook.com/ricsaturay/posts/pfbid0pZSsrt8MAKu1qCL1xJAtTmvSoiiPC5zDzrcmyTBNahE5Hra3nnms1D7weoN3ex5Jl?__cft__[0]=AZWjD8d3n7uSC4-ZezI8LqcPhtoomYfjg2tb62za0jH7owqDYdZhkCP7XIzyP6sLs0nHAI3HEnrVUeLvuPk9T0jHUWI1KPTqNrK1HOAc0eMF1HmQL6TjNeSZ89WkbHmLWkg&__tn__=%2CO%2CP-R))_
