@@ -19,5 +19,5 @@ Marami pang pwedeng i-improve sa communication ng weather information, and I thi
 
 **To cite this work**:
 
-Saturay, Ricarido Jr. (2024). _PAGASA rain forecast performance for Tropical Cyclone Kristine (Trami) 2024_. Daluyong. Retrieved \<date of access\> from [https://github.com/ricsatjr/daluyong/wiki/warning-lead-time-and-class-suspensions](https://github.com/ricsatjr/daluyong/wiki/navigating-PAGASA-weather-info)
+Saturay, Ricarido Jr. (2024). _PAGASA rain forecast performance for Tropical Cyclone Kristine (Trami) 2024_. Daluyong. Retrieved \<date of access\> from [https://github.com/ricsatjr/daluyong/wiki/PAGASA-rain-forecast-for-KristinePH-(Trami)](https://github.com/ricsatjr/daluyong/wiki/PAGASA-rain-forecast-for-KristinePH-(Trami))
 
