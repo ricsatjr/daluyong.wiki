@@ -49,11 +49,25 @@ style STORMSURGE stroke:#f00,stroke-width:4px
 style BAHA stroke:#f00,stroke-width:4px
 style LANDSLIDE stroke:#f00,stroke-width:4px
 style DAGAT stroke:#f00,stroke-width:4px
+0(PAGASA Homepage) --> 2(Tropical Cyclone)
+%% 2(Tropical Cyclone) --> 2.1(TC advisory)
+2(Tropical Cyclone) --> 2.2(TC bulletin)
+2.2(TC bulletin) --> 2.2.1(TC Wind Signal)
+2.2(TC bulletin) --> 2.2.4(Hazards on coastal waters)
+%% 2(Tropical Cyclone) --> 2.3(TC threat potential forecast)
+2(Tropical Cyclone) --> 2.4(Forecast storm surge)
+
+0(PAGASA Homepage) --> 4(Flood)
+4(Flood) --> 4.1(Flood information)
+4.1(Flood information) --> 4.1.3(Metro Manila flood monitoring)
+4.1(Flood information) --> 4.1.1(18 major river basins)
+4.1(Flood information) --> 4.1.2(Dams subbasins)
+
 
 0(PAGASA Homepage) --> 3(Regional forecasts for NLuz, NCR, SLuz, Vis, Min)
 %% 3(Regional forecasts for NLuz, NCR, SLuz, Vis, Min) --> 3.1(Regional weather forecast - daily)
 %% 3(Regional forecasts for NLuz, NCR, SLuz, Vis, Min) --> 3.2(Extended weather outlook - 5-day)  
-3(Regional forecasts for NLuz, NCR, SLuz, Vis, Min) --> 3.3(Rainfall warning - 3-hour)
+3(Regional forecasts for NLuz, NCR, SLuz, Vis, Min) --> 3.3(Rainfall warning - 2 to 3 hours)
 3(Regional forecasts for NLuz, NCR, SLuz, Vis, Min) --> 3.4(Thunderstorm warning)
 
 0(PAGASA Homepage) --> 1(Weather)
@@ -63,19 +77,7 @@ style DAGAT stroke:#f00,stroke-width:4px
 1.1(General Weather) --> 1.1.3(Weather advisory)
 1.1.3(Weather advisory) --> 1.1.3.1(Heavy rainfall outlook - 1 to 3 days)
 
-0(PAGASA Homepage) --> 4(Flood)
-4(Flood) --> 4.1(Flood information)
-4.1(Flood information) --> 4.1.3(Metro Manila flood monitoring)
-4.1(Flood information) --> 4.1.1(18 major river basins)
-4.1(Flood information) --> 4.1.2(Dams subbasins)
 
-0(PAGASA Homepage) --> 2(Tropical Cyclone)
-%% 2(Tropical Cyclone) --> 2.1(TC advisory)
-2(Tropical Cyclone) --> 2.2(TC bulletin)
-2.2(TC bulletin) --> 2.2.1(TC Wind Signal)
-2.2(TC bulletin) --> 2.2.4(Hazards on coastal waters)
-%% 2(Tropical Cyclone) --> 2.3(TC threat potential forecast)
-2(Tropical Cyclone) --> 2.4(Forecast storm surge)
 
 
 HANGIN(HANGIN)
@@ -93,8 +95,8 @@ ULAN(ULAN) --> BAHA(BAHA)
 4.1.3(Metro Manila flood monitoring) --> BAHA(BAHA)  
 
 2.2.1(TC Wind Signal) --> HANGIN(HANGIN)
-2.4(Forecast storm surge) --> STORMSURGE(STORM SURGE)
 2.2.4(Hazards on coastal waters) --> DAGAT(DAGAT)
+2.4(Forecast storm surge) --> STORMSURGE(STORM SURGE)
 STORMSURGE(STORM SURGE) --> BAHA(BAHA)
 
 ```
