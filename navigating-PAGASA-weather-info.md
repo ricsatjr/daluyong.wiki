@@ -1,7 +1,7 @@
 # How I navigate the PAGASA weather information system 
 **Ricarido M. Saturay, Jr.**
 
-updated: November 7, 2024  
+updated: November 8, 2024  
 
 ## PAUNAWA AT DISCLAIMER
 Ang mga nakasulat dito ay hindi opisyal na impormasyon mula sa PAGASA. Ibinabahagi ko lang ang aking paraan para mas maunawaan at magamit ko ang impormasyong galing sa PAGASA website. 
