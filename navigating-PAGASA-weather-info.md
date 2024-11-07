@@ -114,6 +114,8 @@ Ngayon, mayroon nang **Heavy rainfall outlook**, at nasanay na rin tayo na mayro
 
 Ingat po tayong lahat!
 
+-------------------
+
 **To cite this work**:
 
 Saturay, Ricarido Jr. (2024). _How i navigate the PAGASA weather information system_. Daluyong. Retrieved \<date of access\> from [https://github.com/ricsatjr/daluyong/wiki/warning-lead-time-and-class-suspensions](https://github.com/ricsatjr/daluyong/wiki/navigating-PAGASA-weather-info)
