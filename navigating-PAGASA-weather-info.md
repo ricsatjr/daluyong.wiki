@@ -1,4 +1,4 @@
-# Navigating the PAGASA weather information system 
+# How I navigate the PAGASA weather information system 
 **Ricarido M. Saturay, Jr.**
 
 updated: November 7, 2024  
@@ -104,5 +104,5 @@ Hindi ko sinama sa flowchart ang lahat ng impormasyon sa website ng PAGASA. Isin
 
 **To cite this work**:
 
-Saturay, Ricarido Jr. (2024). _Navigating the PAGASA weather information system_. Daluyong. Retrieved \<date of access\> from [https://github.com/ricsatjr/daluyong/wiki/warning-lead-time-and-class-suspensions](https://github.com/ricsatjr/daluyong/wiki/navigating-PAGASA-weather-info)
+Saturay, Ricarido Jr. (2024). _How i navigate the PAGASA weather information system_. Daluyong. Retrieved \<date of access\> from [https://github.com/ricsatjr/daluyong/wiki/warning-lead-time-and-class-suspensions](https://github.com/ricsatjr/daluyong/wiki/navigating-PAGASA-weather-info)
 
