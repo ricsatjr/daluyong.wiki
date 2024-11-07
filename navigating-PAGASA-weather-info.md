@@ -44,7 +44,71 @@ I think the length of the forecast period is the primary difference between the 
 
 (to be continued)
 
+## Ano'ng impormasyon ang kailangan mo?
 
+```mermaid
+graph LR
+
+%%A[Square Rect] -- Link text --> B((Circle))
+%%A --> C(Round Rect)
+%%B --> D{Rhombus}
+%%C --> D
+
+ 
+ULAN(ULAN)
+ULAN(ULAN) --> BAHA(BAHA)
+ULAN(ULAN) --> LANDSLIDE(LANDSLIDE)
+HANGIN(HANGIN)
+STORMSURGE(STORM SURGE)
+STORMSURGE(STORM SURGE) --> BAHA(BAHA)
+BAHA(BAHA)
+LANDSLIDE(LANDSLIDE)
+DAGAT(DAGAT)
+Hazardmaps((hazard maps))
+%%Hazardmaps((hazard maps)) --> LANDSLIDE(LANDSLIDE)
+%%Hazardmaps((hazard maps)) --> BAHA(BAHA)
+%%Hazardmaps((hazard maps)) --> STORMSURGE(STORM SURGE)
+
+style ULAN stroke-width:4px
+style HANGIN stroke-width:4px
+style STORMSURGE stroke-width:4px
+style BAHA stroke-width:4px
+style LANDSLIDE stroke-width:4px
+style DAGAT stroke-width:4px
+style Hazardmaps stroke-width:4px
+
+
+0(PAGASA Home) --> 1(Weather)
+1(Weather) --> 1.1(General Weather)
+%% 1.1(General Weather) --> 1.1.1(Daily weather forecast)
+%% 1.1(General Weather) --> 1.1.2(Weekly weather outlook)
+1.1(General Weather) --> 1.1.3(Weather advisory)
+1.1.3(Weather advisory) --> 1.1.3.1(Heavy rainfall outlook - 1 to 3 days)
+
+0(PAGASA Home) --> 2(Tropical Cyclone)
+%% 2(Tropical Cyclone) --> 2.1(TC advisory)
+2(Tropical Cyclone) --> 2.2(TC bulletin)
+2.2(TC bulletin) --> 1.1.3(Weather advisory)
+2.2(TC bulletin) --> 2.2.1(TC Wind Signal)
+2.2(TC bulletin) --> 2.2.4(Hazards on coastal waters)
+%% 2(Tropical Cyclone) --> 2.3(TC threat potential forecast)
+2(Tropical Cyclone) --> 2.4(Forecast storm surge)
+
+0(PAGASA Home) --> 3(Regional forecasts for NLuz, NCR, SLuz, Vis, Min)
+%% 3(Regional forecasts for NLuz, NCR, SLuz, Vis, Min) --> 3.1(Regional weather forecast - daily)
+%% 3(Regional forecasts for NLuz, NCR, SLuz, Vis, Min) --> 3.2(Extended weather outlook - 5-day)  
+3(Regional forecasts for NLuz, NCR, SLuz, Vis, Min) --> 3.3(Rainfall warning - 3-hour)
+3(Regional forecasts for NLuz, NCR, SLuz, Vis, Min) --> 3.4(Thunderstorm warning)
+
+3.4(Thunderstorm warning) --> ULAN(ULAN)
+3.3(Rainfall warning - 3-hour) --> ULAN(ULAN) 
+1.1.3.1(Heavy rainfall outlook - 1 to 3 days) --> ULAN(ULAN)  
+
+2.2.1(TC Wind Signal) --> HANGIN(HANGIN)
+2.4(Forecast storm surge) --> STORMSURGE(STORM SURGE)
+2.2.4(Hazards on coastal waters) --> DAGAT(DAGAT)
+
+```
 
 **To cite this work**:
 
