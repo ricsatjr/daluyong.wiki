@@ -104,6 +104,18 @@ Hindi ko sinama sa flowchart ang lahat ng impormasyon sa website ng PAGASA. Isin
 
 Syempre, pinakamainam kung magagawa sa lokal na antas (LGU at local DRRM units) na ikonsolida at gawing actionable ang impormasyon sa itaas, dahil kailangan iakma ang mga ito sa lokal na kondisyon ng mga lugar. Pero wala ring masama kung mas maraming mamamayan ang may kakayanan na unawain ang impormasyong ibinibigay ng PAGASA.   
 
+# Iba-ibang ulan
+_(This is from my [Facebook post, as of November 8, 0800H PST](https://www.facebook.com/ricsaturay/posts/pfbid0374tkcdBqwdW8TUMH7p9VPuNT5GfUWQ9JEsKYUruuBUmiywBStbaRCvwNSkLG9ik2l?)_
+
+
+Magandang umaga! 
+
+Nakita niyo na ang mga bagong  impormasyon sa [Dost_pagasa](https://www.facebook.com/PAGASA.DOST.GOV.PH) fb page? Mas madalas na nating nakikita ang **Weather Advisory** post na nagtataglay ng  impormasyon tungkol sa **Heavy rainfall outlook**. Ito yung inaasahang dami ng ulan sa loob ng 1 hanggang 3 araw. May kasama na rin itong pagsasalarawan ng scenario ng baha at landslide katumbas ng iba't-ibang dami ng ulan. 
+
+Ngayon, mayroon nang **Heavy rainfall outlook**, at nasanay na rin tayo na mayroon ring nakikitang **Heavy rainfall warning** (ito yung yellow, orange, at red rainfall warning). Isama pa natin ang **Thunderstorm warning**.  Magkakaiba ang mga ito, bagamat may kaugnayan rin sa isa't-isa. Maganda sanang mabigyan ng linaw ng [Dost_pagasa](https://www.facebook.com/PAGASA.DOST.GOV.PH) kung ano ang pagkakaiba ng mga ito, at paano natin magagamit ang mga ito para sa ating kaligtasan. 
+
+Ingat po tayong lahat!
+
 **To cite this work**:
 
 Saturay, Ricarido Jr. (2024). _How i navigate the PAGASA weather information system_. Daluyong. Retrieved \<date of access\> from [https://github.com/ricsatjr/daluyong/wiki/warning-lead-time-and-class-suspensions](https://github.com/ricsatjr/daluyong/wiki/navigating-PAGASA-weather-info)
