@@ -40,15 +40,13 @@ Para malaman kung delikado ba ang lugar niyo sa baha, landslide, o stormsurge,  
 ```mermaid
 graph LR
 
-
-
-
 style ULAN stroke:#f00,stroke-width:4px
 style HANGIN stroke:#f00,stroke-width:4px
 style STORMSURGE stroke:#f00,stroke-width:4px
 style BAHA stroke:#f00,stroke-width:4px
 style LANDSLIDE stroke:#f00,stroke-width:4px
 style DAGAT stroke:#f00,stroke-width:4px
+
 0(PAGASA Homepage) --> 2(Tropical Cyclone)
 %% 2(Tropical Cyclone) --> 2.1(TC advisory)
 2(Tropical Cyclone) --> 2.2(TC bulletin)
@@ -87,7 +85,7 @@ ULAN(ULAN) --> LANDSLIDE(LANDSLIDE)
 ULAN(ULAN) --> BAHA(BAHA)
 
 3.4(Thunderstorm warning) --> ULAN(ULAN)
-3.3(Rainfall warning - 3-hour) --> ULAN(ULAN) 
+3.3(Rainfall warning - 2 to 3 hours) --> ULAN(ULAN) 
 1.1.3.1(Heavy rainfall outlook - 1 to 3 days) --> ULAN(ULAN)
 
 4.1.1(18 major river basins) --> BAHA(BAHA)
