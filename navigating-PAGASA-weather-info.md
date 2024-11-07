@@ -104,7 +104,7 @@ Hindi ko sinama sa flowchart ang lahat ng impormasyon sa website ng PAGASA. Isin
 
 Syempre, pinakamainam kung magagawa sa lokal na antas (LGU at local DRRM units) na ikonsolida at gawing actionable ang impormasyon sa itaas, dahil kailangan iakma ang mga ito sa lokal na kondisyon ng mga lugar. Pero wala ring masama kung mas maraming mamamayan ang may kakayanan na unawain ang impormasyong ibinibigay ng PAGASA.   
 
-# Iba-ibang ulan
+## Iba-ibang ulan
 _(This is from my [Facebook post, as of November 8, 0800H PST](https://www.facebook.com/ricsaturay/posts/pfbid0374tkcdBqwdW8TUMH7p9VPuNT5GfUWQ9JEsKYUruuBUmiywBStbaRCvwNSkLG9ik2l?)_
 
 
