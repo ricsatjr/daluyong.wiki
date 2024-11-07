@@ -9,7 +9,7 @@ Cheers,
 -----------------------
 
 The entire wiki, and all articles here are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/CC_BY_icon.svg/88px-CC_BY_icon.svg.png)
+[![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/CC_BY_icon.svg/88px-CC_BY_icon.svg.png)](https://creativecommons.org/licenses/by/4.0/)
 
 You are free to:
 * Share — copy and redistribute the material in any medium or format for any purpose, even commercially.
