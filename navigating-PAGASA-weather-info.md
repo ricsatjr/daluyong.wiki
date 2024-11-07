@@ -54,17 +54,15 @@ graph LR
 %%B --> D{Rhombus}
 %%C --> D
 
- 
-ULAN(ULAN)
-ULAN(ULAN) --> BAHA(BAHA)
-ULAN(ULAN) --> LANDSLIDE(LANDSLIDE)
 HANGIN(HANGIN)
-STORMSURGE(STORM SURGE)
-STORMSURGE(STORM SURGE) --> BAHA(BAHA)
-BAHA(BAHA)
-LANDSLIDE(LANDSLIDE)
 DAGAT(DAGAT)
-Hazardmaps((hazard maps))
+ULAN(ULAN)
+ULAN(ULAN) --> LANDSLIDE(LANDSLIDE)
+ULAN(ULAN) --> BAHA(BAHA)
+STORMSURGE(STORM SURGE) --> BAHA(BAHA)
+
+%%Hazardmaps((hazard maps))
+%%style Hazardmaps stroke-width:4px
 %%Hazardmaps((hazard maps)) --> LANDSLIDE(LANDSLIDE)
 %%Hazardmaps((hazard maps)) --> BAHA(BAHA)
 %%Hazardmaps((hazard maps)) --> STORMSURGE(STORM SURGE)
@@ -75,7 +73,12 @@ style STORMSURGE stroke-width:4px
 style BAHA stroke-width:4px
 style LANDSLIDE stroke-width:4px
 style DAGAT stroke-width:4px
-style Hazardmaps stroke-width:4px
+
+0(PAGASA Home) --> 3(Regional forecasts for NLuz, NCR, SLuz, Vis, Min)
+%% 3(Regional forecasts for NLuz, NCR, SLuz, Vis, Min) --> 3.1(Regional weather forecast - daily)
+%% 3(Regional forecasts for NLuz, NCR, SLuz, Vis, Min) --> 3.2(Extended weather outlook - 5-day)  
+3(Regional forecasts for NLuz, NCR, SLuz, Vis, Min) --> 3.3(Rainfall warning - 3-hour)
+3(Regional forecasts for NLuz, NCR, SLuz, Vis, Min) --> 3.4(Thunderstorm warning)
 
 
 0(PAGASA Home) --> 1(Weather)
@@ -84,6 +87,7 @@ style Hazardmaps stroke-width:4px
 %% 1.1(General Weather) --> 1.1.2(Weekly weather outlook)
 1.1(General Weather) --> 1.1.3(Weather advisory)
 1.1.3(Weather advisory) --> 1.1.3.1(Heavy rainfall outlook - 1 to 3 days)
+
 
 0(PAGASA Home) --> 2(Tropical Cyclone)
 %% 2(Tropical Cyclone) --> 2.1(TC advisory)
@@ -94,15 +98,23 @@ style Hazardmaps stroke-width:4px
 %% 2(Tropical Cyclone) --> 2.3(TC threat potential forecast)
 2(Tropical Cyclone) --> 2.4(Forecast storm surge)
 
-0(PAGASA Home) --> 3(Regional forecasts for NLuz, NCR, SLuz, Vis, Min)
-%% 3(Regional forecasts for NLuz, NCR, SLuz, Vis, Min) --> 3.1(Regional weather forecast - daily)
-%% 3(Regional forecasts for NLuz, NCR, SLuz, Vis, Min) --> 3.2(Extended weather outlook - 5-day)  
-3(Regional forecasts for NLuz, NCR, SLuz, Vis, Min) --> 3.3(Rainfall warning - 3-hour)
-3(Regional forecasts for NLuz, NCR, SLuz, Vis, Min) --> 3.4(Thunderstorm warning)
+
+0(PAGASA Home) --> 4(Flood)
+4(Flood) --> 4.1(Flood information)
+4.1(Flood information) --> 4.1.3(Metro Manila flood monitoring)
+4.1(Flood information) --> 4.1.1(18 major river basins)
+4.1(Flood information) --> 4.1.2(Dams subbasins)
+4(Flood) --> 4.2(Dam information)
+4.2(Dam information) --> 4.1.2(Dams subbasins)
+
 
 3.4(Thunderstorm warning) --> ULAN(ULAN)
 3.3(Rainfall warning - 3-hour) --> ULAN(ULAN) 
-1.1.3.1(Heavy rainfall outlook - 1 to 3 days) --> ULAN(ULAN)  
+1.1.3.1(Heavy rainfall outlook - 1 to 3 days) --> ULAN(ULAN)
+
+4.1.1(18 major river basins) --> BAHA(BAHA)
+4.1.2(Dams subbasins) --> BAHA(BAHA)
+4.1.3(Metro Manila flood monitoring) --> BAHA(BAHA)  
 
 2.2.1(TC Wind Signal) --> HANGIN(HANGIN)
 2.4(Forecast storm surge) --> STORMSURGE(STORM SURGE)
