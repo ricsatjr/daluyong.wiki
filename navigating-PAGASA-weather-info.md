@@ -100,7 +100,7 @@ STORMSURGE(STORM SURGE) --> BAHA(BAHA)
 ```
 Hindi ko sinama sa flowchart ang lahat ng impormasyon sa website ng PAGASA. Isinama ko lang ang sa tingin ko ay mga kritikal na impormasyong hinahanap ng ating kababayan kapag masama ang lagay ng panahon. Tinanggal ko rin ang ilang ugnayan (links) ng mga ulat para mas mapasimple ang flowchart. Halimbawa, ang **heavy rainfall outlook** ay binabanggit sa **TC bulletin**, pero tinanggal ko na lang ang kanilang ugnayan dahil makukuha pa rin naman ang **heavy rainfall outlook** kahit di ka dumaan sa **TC bulletin**. 
 
-
+Syempre, pinakamainam kung magagawa sa lokal na antas (LGU at local DRRM units) na ikonsolida at gawing actionable ang impormasyon sa itaas, dahil kailangan iakma ang mga ito sa lokal na kondisyon ng mga lugar. Pero wala ring masama kung mas maraming mamamayan ang may kakayanan na unawain ang impormasyong ibinibigay ng PAGASA.   
 
 **To cite this work**:
 
