@@ -1,9 +1,9 @@
 # My own PAGASA dashboard
 Just a little experiment on extracting and displaying some recent info from PAGASA. 
 
+<a href="https://raw.githubusercontent.com/ricsatjr/daluyong/main/codes/latest_tcb.pdf" target="_blank">View Latest Tropical Cyclone Bulletin</a>
 
-[View Tropical Cyclone Bulletin PDF](https://raw.githubusercontent.com/ricsatjr/daluyong/main/codes/latest_tcb.pdf){:target="_blank"}
+<a href="https://raw.githubusercontent.com/ricsatjr/daluyong/main/codes/latest_wa.pdf" target="_blank">View Latest Weather Advisory</a>
 
-[View Weather Advisory PDF](https://raw.githubusercontent.com/ricsatjr/daluyong/main/codes/latest_wa.pdf){:target="_blank"}
 
 ![Tropical Cyclone Threat Potential](https://github.com/ricsatjr/daluyong/blob/main/codes/latest_tcthreat.png)
