@@ -3,6 +3,8 @@ Just a little experiment on extracting and displaying some recent info from PAGA
 
 <a href="https://raw.githubusercontent.com/ricsatjr/daluyong/main/codes/latest_tcb.pdf" target="_blank">View Latest Tropical Cyclone Bulletin</a>
 
+<a href="https://mozilla.github.io/pdf.js/web/viewer.html?file=https://raw.githubusercontent.com/ricsatjr/daluyong/main/codes/latest_tcb.pdf" target="_blank">View Latest Tropical Cyclone Bulletin</a>
+
 <a href="https://raw.githubusercontent.com/ricsatjr/daluyong/main/codes/latest_wa.pdf" target="_blank">View Latest Weather Advisory</a>
 
 
